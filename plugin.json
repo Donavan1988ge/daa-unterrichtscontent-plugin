@@ -1,0 +1,15 @@
+{
+  "name": "daa-unterrichtscontent",
+  "displayName": "DAA Unterrichtscontent",
+  "version": "1.0.0",
+  "description": "Erstellt vollständige DAA-Unterrichtsmaterialien für IT-Umschulungen: interaktive Offline-IBL-Module mit NotebookLM-Lernvideo, PowerPoint-Folien im DAA-Master, S/W-druckfreundliche Teilnehmer-Scripts (DOCX/PDF) und Dozenten-Lösungsseiten.",
+  "author": "Deutsche Angestellten-Akademie · IT-Umschulung",
+  "homepage": "https://github.com/Donavan1988ge/daa-unterrichtscontent-plugin",
+  "repository": "https://github.com/Donavan1988ge/daa-unterrichtscontent-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Erstelle DAA-Unterrichtscontent nach diesem Wochenplan inklusive NotebookLM-Lernvideos",
+    "Baue ein interaktives IBL-Modul und eine Präsentation im DAA-Design für Tag 1",
+    "Erstelle ein druckfreundliches Teilnehmer-Script (DOCX und PDF) und eine Dozenten-Lösungsseite"
+  ]
+}
